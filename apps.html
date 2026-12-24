@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>課程補充 APP 專區｜Candle Castle 燭堡手作香氛工作室</title>
+  <meta name="description" content="由高雄楠梓 Candle Castle 燭堡手作香氛工作室（小雨老師）免費提供給燭寶使用的 4 款線上香氛手作工具：擴香石換算小助理、塔羅香氛占卜、精油配方實驗室與 KPIA2 精油調配小助理。" />
+
+  <!-- Open Graph 社群分享預覽設定 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Candle Castle 燭堡手作香氛工作室" />
+  <meta property="og:title" content="課程補充 APP 專區（免費線上工具）｜Candle Castle 燭堡" />
+  <meta property="og:description" content="手機免安裝、打開即可使用！集結擴香石換算、塔羅香氛占卜、精油配方實驗室與 KPIA2 精油調配小助理。" />
+  <meta property="og:image" content="https://carspctsai-crypto.github.io/candle-castle/images/kcca.jpg" />
+
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --pink: #F3BDB7;
+      --pink-soft: #FDF3F1;
+      --peach: #FAD7C3;
+      --peach-soft: #FFF7F2;
+      --white: #FFFFFF;
+      --bg: #FFFBF9;
+      --ink: #1A1A1A;
+      --muted: #5C5552;
+      --accent: #A6655D;
+      --border: #EFE2DC;
+      --shadow-sm: 0 4px 16px rgba(26, 26, 26, 0.05);
+      --shadow-md: 0 12px 32px rgba(26, 26, 26, 0.08);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+      --max-w: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at 88% 10%, var(--peach-soft) 0%, transparent 42%),
+                  radial-gradient(circle at 12% 45%, var(--pink-soft) 0%, transparent 40%),
+                  var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-logo {
+      width: 44px; height: 44px; border-radius: 12px; object-fit: cover;
+      border: 1px solid var(--border); background: var(--pink-soft); flex-shrink: 0;
+    }
+    .brand-text { line-height: 1.25; }
+    .brand-title { font-family: "Noto Serif TC", serif; font-size: 1.05rem; font-weight: 700; }
+    .brand-sub { font-size: 0.76rem; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 0.92rem; font-weight: 500; }
+    .nav-links a { color: var(--muted); transition: color 0.2s; white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); font-weight: 700; }
+    .back-home-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px;
+      border-radius: var(--radius-pill); background: var(--ink); color: var(--white);
+      font-size: 0.88rem; font-weight: 500; transition: transform 0.2s, opacity 0.2s; white-space: nowrap;
+    }
+    .back-home-btn:hover { transform: translateY(-1px); opacity: 0.92; }
+
+    /* Main */
+    main { flex: 1; padding: 48px 0 72px; }
+    .page-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: flex-end; gap: 20px; margin-bottom: 28px;
+    }
+    .section-eyebrow {
+      display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent); background: var(--pink-soft);
+      padding: 4px 12px; border-radius: var(--radius-pill); margin-bottom: 10px;
+    }
+    .page-title { font-family: "Noto Serif TC", serif; font-size: clamp(1.75rem, 3.2vw, 2.35rem); font-weight: 700; line-height: 1.3; }
+    .page-lead { color: var(--muted); font-size: 0.96rem; max-width: 640px; margin-top: 8px; }
+
+    .share-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 18px; border-radius: var(--radius-pill);
+      background: var(--white); border: 1.5px solid var(--pink);
+      color: var(--ink); font-size: 0.88rem; font-weight: 600;
+      transition: background 0.2s, transform 0.2s; white-space: nowrap;
+    }
+    .share-btn:hover { background: var(--pink-soft); transform: translateY(-1px); }
+    .share-btn.copied { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
+    /* Intro Banner */
+    .notice-banner {
+      background: linear-gradient(135deg, var(--pink-soft), var(--peach-soft));
+      border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 22px 26px; margin-bottom: 34px;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 20px; align-items: center;
+    }
+    .notice-banner h2 { font-family: "Noto Serif TC", serif; font-size: 1.12rem; margin-bottom: 6px; }
+    .notice-banner p { font-size: 0.9rem; color: var(--muted); }
+    .notice-box {
+      background: rgba(255, 255, 255, 0.9); border: 1px solid var(--border);
+      border-radius: 14px; padding: 15px 18px; font-size: 0.87rem;
+    }
+    .notice-box strong { display: block; margin-bottom: 4px; color: var(--ink); }
+
+    /* 4 App Cards Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .app-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .app-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--pink);
+    }
+
+    .app-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .app-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, var(--pink-soft), var(--peach-soft));
+      border: 1px solid var(--border);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .app-cat-pill {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--pink-soft);
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+    }
+
+    .app-title {
+      font-family: "Noto Serif TC", serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .app-desc {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .app-features {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+      color: var(--ink);
+    }
+    .app-features li {
+      position: relative;
+      padding-left: 16px;
+    }
+    .app-features li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.75rem;
+      top: 1px;
+    }
+
+    .app-course-tag {
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: var(--peach-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 20px;
+    }
+    .app-course-tag strong { color: var(--ink); }
+
+    .app-open-btn {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: var(--radius-pill);
+      background: var(--ink);
+      color: var(--white);
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .app-open-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .app-card:nth-child(even) .app-open-btn {
+      background: var(--pink);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Bottom CTA */
+    .bottom-cta {
+      margin-top: 48px;
+      background: linear-gradient(140deg, var(--pink-soft) 0%, var(--peach-soft) 100%);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .bottom-cta h2 { font-family: "Noto Serif TC", serif; font-size: 1.28rem; margin-bottom: 6px; }
+    .bottom-cta p { font-size: 0.9rem; color: var(--muted); max-width: 560px; }
+    .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 24px; border-radius: var(--radius-pill); background: var(--ink); color: var(--white);
+      font-size: 0.92rem; font-weight: 600; transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: var(--radius-pill); background: var(--white); color: var(--ink);
+      border: 1px solid var(--border); font-size: 0.92rem; font-weight: 500;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .btn-secondary:hover { background: var(--pink-soft); border-color: var(--pink); }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      padding: 28px 20px 36px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: var(--white);
+    }
+    .footer-disclaimer {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .footer-legal {
+      font-size: 0.76rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.65;
+    }
+
+    @media (max-width: 900px) {
+      .notice-banner, .apps-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+      .app-card { padding: 22px 20px; }
+      .bottom-cta { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg" alt="Candle Castle 燭堡手作香氛工作室 Logo" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <div class="brand-title">Candle Castle 燭堡</div>
+          <div class="brand-sub">課程補充 APP 專區</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="工具專區導覽">
+        <a href="index.html">官網首頁</a>
+        <a href="index.html#group-courses">團體課程</a>
+        <a href="certs.html">韓國證照</a>
+        <a href="#top" class="active">課程補充 APP</a>
+        <a href="index.html#contact">聯絡方式</a>
+      </nav>
+
+      <a href="index.html" class="back-home-btn">← 回到官網首頁</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="section-eyebrow">Free Studio Tools</span>
+          <h1 class="page-title">課程補充 APP 專區</h1>
+          <p class="page-lead">
+            集結 4 款由小雨老師親自為燭寶打造的免費線上工具，手機免下載安裝，點選卡片即可另開新分頁直接試算與使用。
+          </p>
+        </div>
+
+        <button type="button" class="share-btn" id="sharePageBtn">
+          一鍵複製本專區連結
+        </button>
+      </div>
+
+      <div class="notice-banner">
+        <div>
+          <h2>課後複習、日常調香都能馬上用</h2>
+          <p>
+            每一款工具皆支援手機與電腦瀏覽器開啟，試算或抽牌後皆可<strong>一鍵複製結果</strong>，方便存入個人筆記，或直接貼到官方 LINE 與小雨老師討論配方細節。
+          </p>
+        </div>
+        <div class="notice-box">
+          <strong>免費提供・歡迎燭寶回饋</strong>
+          <div>此補充由燭堡-小雨老師提供，僅提供免費使用；製作上或使用上有問題皆歡迎燭寶告知！</div>
+        </div>
+      </div>
+
+      <div class="apps-grid">
+        <!-- 1. 擴香石換算小助理 -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                <line x1="8" y1="6" x2="16" y2="6"></line>
+                <line x1="8" y1="12" x2="10" y2="12"></line>
+                <line x1="14" y1="12" x2="16" y2="12"></line>
+                <line x1="8" y1="16" x2="10" y2="16"></line>
+                <line x1="14" y1="16" x2="16" y2="16"></line>
+              </svg>
+            </div>
+            <span class="app-cat-pill">擴香石比例換算</span>
+          </div>
+          <h2 class="app-title">擴香石換算小助理</h2>
+          <p class="app-desc">
+            將矽膠模具裝滿清水秤重並輸入克數，一秒精準換算所需石膏粉與 35% 調配水量，新手倒模不再抓不準比例。
+          </p>
+          <ul class="app-features">
+            <li>套用「滿水重 × 1.6」快速得出石膏粉克數</li>
+            <li>自動計算 35% 黃金調配水量比例</li>
+            <li>支援一鍵複製換算結果，方便建立模具筆記</li>
+          </ul>
+          <div class="app-course-tag"><strong>延伸對應課程：</strong>韓國 KCCA 蠟燭師資課程</div>
+          <a
+            href="https://carspctsai-crypto.github.io/candlecastle/gypsumpowder"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="app-open-btn"
+          >
+            開啟擴香石換算小助理 ↗
+          </a>
+        </article>
+
+        <!-- 2. 塔羅占卜（可搭配香氛使用） -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+              </svg>
+            </div>
+            <span class="app-cat-pill">直覺抽牌・香氛靈感</span>
+          </div>
+          <h2 class="app-title">塔羅占卜（可搭配香氛使用）</h2>
+          <p class="app-desc">
+            深呼吸靜下心，選出想詢問的生活面向並憑直覺抽牌，探索 22 張塔羅大牌正逆位訊息，同時獲得專屬搭配香調靈感。
+          </p>
+          <ul class="app-features">
+            <li>涵蓋工作、健康、人際關係、財運與整體運勢 5 大主題</li>
+            <li>完整 22 張大阿爾克那正逆位抽牌體驗</li>
+            <li>每張牌皆附專屬香氛前中後調靈感與療癒小語</li>
+          </ul>
+          <div class="app-course-tag"><strong>延伸對應課程：</strong>MBTI 16 人格調香・KPIA 1＆2・團體調香</div>
+          <a
+            href="https://carspctsai-crypto.github.io/tarot/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="app-open-btn"
+          >
+            開啟塔羅香氛占卜 ↗
+          </a>
+        </article>
+
+        <!-- 3. 精油配方實驗室 -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"></path>
+                <path d="M8.5 2h7"></path>
+                <path d="M7 16h10"></path>
+              </svg>
+            </div>
+            <span class="app-cat-pill">芳療功效自動配對</span>
+          </div>
+          <h2 class="app-title">精油配方實驗室</h2>
+          <p class="app-desc">
+            不知道該怎麼選精油？依基底容量、塗抹部位安全濃度與 8 大芳療效果，自動為你配對前中後調天然精油與精確滴數。
+          </p>
+          <ul class="app-features">
+            <li>提供 10／20／30 ml 容量與 1%／3%／5% 安全濃度換算</li>
+            <li>內建減肥瘦身、美容護膚、運動舒緩、放鬆等 8 大需求</li>
+            <li>可一鍵重新搭配、複製配方，並附光敏性與安全叮嚀</li>
+          </ul>
+          <div class="app-course-tag"><strong>延伸對應課程：</strong>韓國 KPIA2 精油大師調香課程</div>
+          <a
+            href="https://carspctsai-crypto.github.io/fragrance/lab"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="app-open-btn"
+          >
+            開啟精油配方實驗室 ↗
+          </a>
+        </article>
+
+        <!-- 4. KPIA2 精油調配小助理 -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <div class="app-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.8-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"></path>
+                <path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"></path>
+              </svg>
+            </div>
+            <span class="app-cat-pill">24 款精油自由調香</span>
+          </div>
+          <h2 class="app-title">KPIA2 精油調配小助理</h2>
+          <p class="app-desc">
+            收錄 KPIA2 課程 24 款天然精油與功效重點，讓你自由加減每一款精油滴數，即時掌握安全上限與前中後調香氛平衡。
+          </p>
+          <ul class="app-features">
+            <li>依全部／前調／中調／後調快速篩選 24 款天然精油</li>
+            <li>底部即時顯示前中後調比例條，超過安全滴數自動提醒</li>
+            <li>自動記憶上次調配進度，完成即可一鍵複製完整配方</li>
+          </ul>
+          <div class="app-course-tag"><strong>延伸對應課程：</strong>韓國 KPIA2 精油大師調香課程</div>
+          <a
+            href="https://carspctsai-crypto.github.io/fragrance/index"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="app-open-btn"
+          >
+            開啟 KPIA2 精油調配小助理 ↗
+          </a>
+        </article>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="bottom-cta">
+        <div>
+          <h2>使用上有疑問，或想親手學習完整調香與手作課程？</h2>
+          <p>
+            無論是作品製作遇到小狀況、想詢問企業團體包班，或是規劃韓國師資證書進修，都歡迎隨時私訊官方 LINE 找小雨老師聊聊！
+          </p>
+        </div>
+        <div class="cta-btns">
+          <a href="https://line.me/R/ti/p/@sbu7379w" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            LINE 聯繫小雨老師（@sbu7379w）
+          </a>
+          <a href="certs.html" class="btn-secondary">查詢韓國證照 →</a>
+          <a href="index.html" class="btn-secondary">← 返回官網首頁</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-disclaimer">
+        此補充由燭堡-小雨老師提供，僅提供免費使用；製作上或使用上有問題皆歡迎燭寶告知
+      </p>
+      <p class="footer-legal">
+        ※ 各項工具之計算數值、香氛靈感與精油功效簡介僅供個人手作學習與課後參考，使用精油請留意個人膚質、光敏性、孕婦／幼童禁忌與安全稀釋濃度；禁止商業轉載或二次販售。<br />
+        © 2026 Candle Castle 燭堡手作香氛工作室｜主理講師：蔡雅卉（小雨老師）｜高雄楠梓預約制工作室
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const sharePageBtn = document.getElementById("sharePageBtn");
+    sharePageBtn.addEventListener("click", async () => {
+      const shareUrl = window.location.href;
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+      } catch {
+        const tempArea = document.createElement("textarea");
+        tempArea.value = shareUrl;
+        tempArea.style.position = "fixed";
+        tempArea.style.opacity = "0";
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempArea);
+      }
+      sharePageBtn.classList.add("copied");
+      sharePageBtn.textContent = "✓ 已複製專區網址！可分享給燭寶";
+      setTimeout(() => {
+        sharePageBtn.classList.remove("copied");
+        sharePageBtn.textContent = "一鍵複製本專區連結";
+      }, 2200);
+    });
+  </script>
+</body>
+</html>
