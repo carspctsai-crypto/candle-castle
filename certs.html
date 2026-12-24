@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>韓國專業師資證書課程｜Candle Castle 燭堡手作香氛工作室</title>
+  <meta name="description" content="Candle Castle 燭堡手作香氛工作室（高雄楠梓・小雨老師）嚴選14項韓國協會師資證書課程，涵蓋香氛蠟燭、KPIA調香、MBTI調香、藝術線香與玻璃藝術，透明公開學費與銀角零卡分期。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Candle Castle 燭堡手作香氛工作室" />
+  <meta property="og:title" content="韓國專業師資證書課程（14 項認證）｜Candle Castle 燭堡" />
+  <meta property="og:description" content="香氛蠟燭、香水調香與生活美學共 14 門韓國師資證書班，完課附完整獨立講師創業輔導與銀角零卡分期方案。" />
+  <meta property="og:image" content="https://carspctsai-crypto.github.io/candle-castle/images/kcca.jpg" />
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pink: #F3BDB7;
+      --pink-soft: #FDF3F1;
+      --peach: #FAD7C3;
+      --peach-soft: #FFF7F2;
+      --white: #FFFFFF;
+      --bg: #FFFBF9;
+      --ink: #1A1A1A;
+      --muted: #5C5552;
+      --accent: #A6655D;
+      --border: #EFE2DC;
+      --shadow-sm: 0 4px 16px rgba(26, 26, 26, 0.05);
+      --shadow-md: 0 12px 32px rgba(26, 26, 26, 0.08);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+      --max-w: 1160px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at 88% 8%, var(--peach-soft) 0%, transparent 40%),
+                  radial-gradient(circle at 12% 35%, var(--pink-soft) 0%, transparent 38%),
+                  var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-logo {
+      width: 44px; height: 44px; border-radius: 12px; object-fit: cover;
+      border: 1px solid var(--border); background: var(--pink-soft); flex-shrink: 0;
+    }
+    .brand-text { line-height: 1.25; }
+    .brand-title { font-family: "Noto Serif TC", serif; font-size: 1.05rem; font-weight: 700; }
+    .brand-sub { font-size: 0.76rem; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 0.92rem; font-weight: 500; }
+    .nav-links a { color: var(--muted); transition: color 0.2s; white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); font-weight: 700; }
+    .back-home-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px;
+      border-radius: var(--radius-pill); background: var(--ink); color: var(--white);
+      font-size: 0.88rem; font-weight: 500; transition: transform 0.2s, opacity 0.2s; white-space: nowrap;
+    }
+    .back-home-btn:hover { transform: translateY(-1px); opacity: 0.92; }
+
+    /* Main Content */
+    main { padding: 48px 0 72px; }
+    .page-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 30px; }
+    .section-eyebrow {
+      display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent); background: var(--pink-soft);
+      padding: 4px 12px; border-radius: var(--radius-pill); margin-bottom: 10px;
+    }
+    .page-title { font-family: "Noto Serif TC", serif; font-size: clamp(1.75rem, 3.2vw, 2.35rem); font-weight: 700; line-height: 1.3; }
+    .page-lead { color: var(--muted); font-size: 0.96rem; max-width: 660px; margin-top: 8px; }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      padding: 8px 18px; border-radius: var(--radius-pill); border: 1px solid var(--border);
+      background: var(--white); color: var(--muted); font-size: 0.88rem; font-weight: 500; transition: all 0.2s;
+    }
+    .filter-btn:hover { border-color: var(--pink); color: var(--ink); }
+    .filter-btn.active { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
+    /* Banner */
+    .cert-banner {
+      background: linear-gradient(135deg, var(--pink-soft), var(--peach-soft));
+      border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 24px 28px; margin-bottom: 34px;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 20px; align-items: center;
+    }
+    .cert-banner h2 { font-family: "Noto Serif TC", serif; font-size: 1.15rem; margin-bottom: 6px; }
+    .cert-banner p { font-size: 0.9rem; color: var(--muted); }
+    .payment-box {
+      background: rgba(255, 255, 255, 0.9); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px 18px; font-size: 0.88rem;
+    }
+    .payment-box strong { display: block; margin-bottom: 4px; color: var(--ink); }
+
+    /* Cards */
+    .course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .course-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg);
+      overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .course-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .course-thumb { position: relative; aspect-ratio: 4 / 3; background: var(--peach-soft); overflow: hidden; }
+    .course-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .course-cat {
+      position: absolute; top: 12px; left: 12px; background: rgba(255, 255, 255, 0.94);
+      color: var(--ink); font-size: 0.76rem; font-weight: 600; padding: 4px 12px;
+      border-radius: var(--radius-pill); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    .course-days {
+      position: absolute; top: 12px; right: 12px; background: rgba(26, 26, 26, 0.84);
+      color: var(--white); font-size: 0.75rem; font-weight: 500; padding: 4px 11px; border-radius: var(--radius-pill);
+    }
+    .course-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+    .course-title { font-family: "Noto Serif TC", serif; font-size: 1.14rem; font-weight: 700; margin-bottom: 10px; line-height: 1.4; }
+    .cert-points { list-style: none; display: grid; gap: 6px; margin-bottom: 18px; font-size: 0.86rem; color: var(--muted); }
+    .cert-points li { position: relative; padding-left: 14px; }
+    .cert-points li::before { content: "•"; position: absolute; left: 0; color: #C77C72; font-weight: 700; }
+    .course-footer {
+      margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .price-tag { font-size: 0.96rem; font-weight: 700; color: var(--ink); }
+    .price-sub { display: block; font-size: 0.74rem; font-weight: 400; color: var(--muted); }
+    .select-btn {
+      padding: 8px 14px; border-radius: var(--radius-pill); border: 1px solid var(--border);
+      background: var(--white); color: var(--ink); font-size: 0.82rem; font-weight: 600;
+      transition: all 0.2s; white-space: nowrap;
+    }
+    .select-btn:hover { border-color: var(--pink); background: var(--pink-soft); }
+    .select-btn.selected { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
+    /* Bottom CTA */
+    .bottom-cta {
+      margin-top: 52px; background: linear-gradient(140deg, var(--pink-soft) 0%, var(--peach-soft) 100%);
+      border: 1px solid var(--border); border-radius: 24px; padding: 32px 28px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .bottom-cta h2 { font-family: "Noto Serif TC", serif; font-size: 1.3rem; margin-bottom: 4px; }
+    .bottom-cta p { font-size: 0.9rem; color: var(--muted); }
+    .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 24px; border-radius: var(--radius-pill); background: var(--ink); color: var(--white);
+      font-size: 0.92rem; font-weight: 600; transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: var(--radius-pill); background: var(--white); color: var(--ink);
+      border: 1px solid var(--border); font-size: 0.92rem; font-weight: 500;
+    }
+    .btn-secondary:hover { background: var(--pink-soft); border-color: var(--pink); }
+
+    footer {
+      padding: 32px 0 96px; text-align: center; font-size: 0.84rem;
+      color: var(--muted); border-top: 1px solid var(--border); background: var(--white);
+    }
+
+    /* Sticky Bar & Modal */
+    .cart-bar {
+      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%) translateY(120%);
+      width: min(680px, calc(100% - 28px)); background: var(--ink); color: var(--white);
+      border-radius: var(--radius-pill); padding: 12px 18px 12px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      box-shadow: 0 14px 36px rgba(26, 26, 26, 0.28); z-index: 150; transition: transform 0.3s ease;
+    }
+    .cart-bar.visible { transform: translateX(-50%) translateY(0); }
+    .cart-text { font-size: 0.9rem; }
+    .cart-text strong { color: var(--peach); }
+    .cart-actions { display: flex; align-items: center; gap: 8px; }
+    .cart-open-btn {
+      background: var(--pink); color: var(--ink); padding: 8px 18px;
+      border-radius: var(--radius-pill); font-size: 0.86rem; font-weight: 700; white-space: nowrap;
+    }
+    .cart-clear-btn { color: #CFC6C2; font-size: 0.82rem; padding: 6px 10px; }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(26, 26, 26, 0.72);
+      display: none; align-items: center; justify-content: center; padding: 20px; z-index: 200;
+    }
+    .modal-backdrop.open { display: flex; }
+    .inquiry-modal {
+      position: relative; background: var(--white); border-radius: 24px;
+      max-width: 560px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 28px; box-shadow: var(--shadow-md);
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px; width: 38px; height: 38px; border-radius: 50%;
+      background: var(--pink-soft); color: var(--ink); font-size: 1.2rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .inquiry-modal h3 { font-family: "Noto Serif TC", serif; font-size: 1.25rem; margin-bottom: 6px; }
+    .selected-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 6px; background: var(--pink-soft);
+      border: 1px solid var(--pink); padding: 5px 12px; border-radius: var(--radius-pill); font-size: 0.82rem;
+    }
+    .chip button { font-size: 0.9rem; color: #8E5B53; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .form-field label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+    .form-field input {
+      width: 100%; padding: 9px 12px; border: 1px solid var(--border);
+      border-radius: 10px; font-family: inherit; font-size: 0.88rem;
+    }
+    .msg-preview {
+      width: 100%; min-height: 135px; padding: 12px; border: 1px solid var(--border);
+      border-radius: 12px; background: var(--bg); font-family: inherit; font-size: 0.86rem;
+      line-height: 1.6; resize: vertical; margin-bottom: 14px;
+    }
+    .modal-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .modal-btns .btn-primary, .modal-btns .btn-secondary { flex: 1; padding: 11px 16px; font-size: 0.9rem; }
+    .img-fallback {
+      width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 16px; background: linear-gradient(135deg, var(--pink-soft), var(--peach-soft));
+      color: #8E5B53; font-size: 0.82rem;
+    }
+    .img-fallback strong { font-size: 0.88rem; color: var(--ink); margin-bottom: 4px; }
+
+    @media (max-width: 980px) {
+      .cert-banner { grid-template-columns: 1fr; }
+      .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+      .course-grid, .form-grid { grid-template-columns: 1fr; }
+      .cart-bar { border-radius: 18px; padding: 12px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg" alt="Candle Castle 燭堡手作香氛工作室 Logo" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <div class="brand-title">Candle Castle 燭堡</div>
+          <div class="brand-sub">韓國專業師資證書專頁</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="證書專頁導覽">
+        <a href="index.html">官網首頁</a>
+        <a href="index.html#group-courses">團體課程</a>
+        <a href="#top" class="active">韓國證照 (14)</a>
+        <a href="apps.html" target="_blank" rel="noopener noreferrer">課程補充 APP ↗</a>
+        <a href="index.html#contact">聯絡方式</a>
+      </nav>
+
+      <a href="index.html" class="back-home-btn">← 回到官網首頁</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <span class="section-eyebrow">Korean Certifications</span>
+          <h1 class="page-title">韓國專業師資證書課程（14 項認證）</h1>
+          <p class="page-lead">
+            依興趣與創業方向分為「香氛蠟燭」、「香水調香」與「生活美學」三大領域。可點選多門課程加入諮詢清單，快速整理訊息傳至官方 LINE 預約一對一或小班排課。
+          </p>
+        </div>
+
+        <div class="filter-bar" id="certFilters" role="tablist" aria-label="證書課程篩選">
+          <button class="filter-btn active" data-filter="all">全部課程 (14)</button>
+          <button class="filter-btn" data-filter="香氛蠟燭">香氛蠟燭 (5)</button>
+          <button class="filter-btn" data-filter="香水調香">香水調香 (4)</button>
+          <button class="filter-btn" data-filter="生活美學">生活美學 (5)</button>
+        </div>
+      </div>
+
+      <div class="cert-banner">
+        <div>
+          <h2>完課即享完整獨立講師輔導</h2>
+          <p>
+            所有證書課程完成後，工作室都會協助輔導讓你成為獨立講師：完整教授<strong>原料採購管道、協會證書申請流程、商品販售定位、工作室創業指南與成本計算指南</strong>，陪你穩健踏出品牌第一步。
+          </p>
+        </div>
+        <div class="payment-box">
+          <strong>透明學費・安心分期方案</strong>
+          <div>證書課程皆提供<strong>銀角零卡分期（3 期／6 期 0 利率）</strong>，採高雄楠梓工作室一對一或小班預約制彈性排課。</div>
+        </div>
+      </div>
+
+      <div class="course-grid" id="certGrid"></div>
+
+      <div class="bottom-cta">
+        <div>
+          <h2>還在猶豫哪張證書最適合自己？</h2>
+          <p>歡迎直接加官方 LINE 告訴小雨老師你的興趣、預算或創業目標，幫你量身規劃進修順序！</p>
+        </div>
+        <div class="cta-btns">
+          <a href="https://line.me/R/ti/p/@sbu7379w" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            官方 LINE 諮詢（@sbu7379w）
+          </a>
+          <a href="index.html" class="btn-secondary">← 返回官網首頁</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Candle Castle 燭堡手作香氛工作室｜主理講師：蔡雅卉（小雨老師）｜高雄楠梓預約制工作室
+    </div>
+  </footer>
+
+  <!-- Sticky Selected Bar -->
+  <div class="cart-bar" id="cartBar" aria-live="polite">
+    <div class="cart-text">已選取 <strong id="cartCount">0</strong> 門證書課程加入諮詢清單</div>
+    <div class="cart-actions">
+      <button class="cart-clear-btn" id="clearCartBtn" type="button">清空</button>
+      <button class="cart-open-btn" id="openInquiryBtn" type="button">整理諮詢訊息</button>
+    </div>
+  </div>
+
+  <!-- Inquiry Modal -->
+  <div class="modal-backdrop" id="inquiryModal" role="dialog" aria-modal="true" aria-label="快速整理證書諮詢訊息">
+    <div class="inquiry-modal">
+      <button class="modal-close" id="inquiryClose" aria-label="關閉視窗">✕</button>
+      <h3>整理專屬證書進修諮詢訊息</h3>
+      <p style="font-size: 0.86rem; color: var(--muted);">填寫方便上課的時間後會自動組成文字，點選「複製訊息」貼到官方 LINE 即可預約！</p>
+
+      <div class="selected-chips" id="selectedChips"></div>
+
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="inqDate">預計想上課月份／時段</label>
+          <input type="text" id="inqDate" placeholder="例：2027/02 平日白天或假日" />
+        </div>
+        <div class="form-field">
+          <label for="inqPeople">上課人數</label>
+          <input type="text" id="inqPeople" placeholder="例：1 人一對一／2 人同行" />
+        </div>
+        <div class="form-field">
+          <label for="inqGoal">進修目標（選填）</label>
+          <input type="text" id="inqGoal" placeholder="例：興趣進修／未來斜槓教學" />
+        </div>
+        <div class="form-field">
+          <label for="inqName">您的稱呼</label>
+          <input type="text" id="inqName" placeholder="例：林小姐" />
+        </div>
+      </div>
+
+      <textarea class="msg-preview" id="msgPreview" readonly></textarea>
+
+      <div class="modal-btns">
+        <button class="btn-secondary" id="copyMsgBtn" type="button">一鍵複製訊息</button>
+        <a class="btn-primary" href="https://line.me/R/ti/p/@sbu7379w" target="_blank" rel="noopener noreferrer">前往官方 LINE 傳送</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const certCourses = [
+      {
+        id: "korea-01",
+        category: "香氛蠟燭",
+        days: "4 日課程",
+        title: "韓國 KCCA 蠟燭師資課程",
+        img: "images/korea-01.jpg",
+        price: "NT$ 49,000",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "韓式蠟燭講師／新手踏入香氛蠟燭的第一張專業證書",
+          "學會大豆蠟、蜂蠟、石蠟、棕櫚蠟、果凍蠟的運用與製作",
+          "涵蓋翻模製作、擴香石製作與室內擴香精等延伸品項",
+          "總共完成 28 樣作品（27 項指定作品＋1 項學生自創作品）"
+        ]
+      },
+      {
+        id: "korea-02",
+        category: "香氛蠟燭",
+        days: "1 日證書",
+        title: "Real flower 擬真花香氛蠟燭證書課程",
+        img: "images/korea-02.jpg",
+        price: "NT$ 10,800",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "完成三款精緻花束（迷你玫瑰、風信子、銀蓮花）",
+          "蠟片快速製作技巧與花朵層次上色教學",
+          "完整花束結構與組裝手法",
+          "協會另贈送 4 款花型與補充教材"
+        ]
+      },
+      {
+        id: "korea-03",
+        category: "香氛蠟燭",
+        days: "1 日證書",
+        title: "韓國 CLAB 烘焙蠟燭證書（Baking Candle）",
+        img: "images/korea-03.jpg",
+        price: "NT$ 9,500",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "不使用模具，以調和蠟材做出各種逼真烘焙蛋糕質感",
+          "馬芬蛋糕火候裂紋、水果塔皮質感、三層海綿蛋糕、吐司與香蒜麵包",
+          "包含鮮奶油與糖粉製作、仿真水果（切半草莓、橘子果肉）",
+          "獨家贈送：雪莓娘大福與切半月餅製作"
+        ]
+      },
+      {
+        id: "korea-04",
+        category: "香氛蠟燭",
+        days: "1 日課程",
+        title: "蛋糕蠟燭大師證書（KCIA）",
+        img: "images/korea-04.jpg",
+        price: "NT$ 8,800",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "課程作品完成一款完整造型蛋糕蠟燭",
+          "從零學習蛋糕設計與蛋糕體製作說明",
+          "掌握淋面教學、絲滑奶油配方與立體造型捏塑技巧"
+        ]
+      },
+      {
+        id: "korea-05",
+        category: "香氛蠟燭",
+        days: "2 日課程",
+        title: "J Wisdom Baking Candle 韓國烘焙蠟燭",
+        img: "images/korea-05.jpg",
+        price: "NT$ 23,000",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "烘焙蠟燭中的精品課程，學完可靈活延伸應用於市面各式甜點蠟燭",
+          "完成作品：格紋蘋果派、水果流心塔、甜派蠟燭、水果塔蠟燭、菓子泡花派",
+          "完整傳授四款糖粉技巧與進階應用分享"
+        ]
+      },
+      {
+        id: "korea-06",
+        category: "香水調香",
+        days: "6 日課程",
+        title: "KPIA 韓國調香大師課程",
+        img: "images/korea-06.jpg",
+        price: "NT$ 48,800",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "調香理論、發展歷史、香水專業用語與 80 款香料認識嗅吸",
+          "香調訓練共 17 種（4 大花香、複合花香 4 款、柑苔／東方／薰苔調各 3 款）",
+          "實作 8 款香氛品（手部消毒凝膠、滾珠、擴香瓶、噴霧、淡香水、護手霜、固體香水、容器蠟燭）",
+          "報名即贈原裝講義中文版與 80 款香料 Kit（市值 4,800 元）"
+        ]
+      },
+      {
+        id: "korea-07",
+        category: "香水調香",
+        days: "1 日課程",
+        title: "韓國 KPIA2 精油大師調香課程",
+        img: "images/korea-07.jpg",
+        price: "NT$ 22,800",
+        note: "銀角零卡 3 期 0 利率",
+        points: [
+          "精油定義與製作理論、品質產地挑選、安全使用與香調分類",
+          "24 種精油介紹與實作精油香水及調和技巧",
+          "協會統一使用 24 入 5ml 精油＆精油卡牌組",
+          "沒有上過 KPIA LV1 也能直接進修 LV2（不互相衝突）"
+        ]
+      },
+      {
+        id: "korea-08",
+        category: "香水調香",
+        days: "1 日證書",
+        title: "KCCA MBTI 16 人格調香課程",
+        img: "images/korea-08.jpg",
+        price: "NT$ 11,800",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "課程理論：深入學習 MBTI 與 16 型人格特質分析",
+          "MBTI 系列香水品香，透過測驗類型調配出屬於自己的香氣",
+          "完成作品：30ml 香水 × 1 支、10ml 香水 × 3 支、2.5ml 香水 × 4 支"
+        ]
+      },
+      {
+        id: "korea-09",
+        category: "香水調香",
+        days: "1 日課程",
+        title: "ISDH 無酒精基底香水證書",
+        img: "images/korea-09.jpg",
+        price: "NT$ 11,000",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "一次學會 4 種無酒精添加基底：水基底、水乳基底、乳液基底、香膏基底",
+          "溫和親膚配方，廣泛應用於日常生活中的化妝水、乳液、香氛噴霧等"
+        ]
+      },
+      {
+        id: "korea-10",
+        category: "生活美學",
+        days: "1 日證書",
+        title: "2026 最新課程 KCCA 香氛儀式生活美學課程",
+        img: "images/korea-10.jpg",
+        price: "NT$ 11,800",
+        note: "含實體證書・銀角零卡 3・6 期 0 利率",
+        points: [
+          "認識不同類型的香氣產品，掌握不同基底材料的除臭與散香原理",
+          "實作項目：固體芳香劑、明膠芳香劑、水珠芳香劑、廁所禮儀噴霧製作",
+          "學費已包含韓國協會實體證書"
+        ]
+      },
+      {
+        id: "korea-11",
+        category: "生活美學",
+        days: "1 日課程",
+        title: "KCCA 全方位藝術線香課程",
+        img: "images/korea-11.jpg",
+        price: "NT$ 22,000",
+        note: "含實體證書・銀角零卡 3・6 期 0 利率",
+        points: [
+          "掌握香粉與水分黃金比例，徹底解決不易燃燒或易斷裂痛點",
+          "安全均勻將精油／香精溶入香泥，並運用色粉調出溫柔高級韓系色彩",
+          "延伸多種免點火也能散香的紙香與吊卡工藝",
+          "共完成 6 樣作品（線香、倒流香、花型香、紙香、花圈香氛瓶、天然植物薰香）"
+        ]
+      },
+      {
+        id: "korea-12",
+        category: "生活美學",
+        days: "1 日課程",
+        title: "韓國玻璃藝術 KGAD glass art",
+        img: "images/korea-12.jpg",
+        price: "NT$ 21,800",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "安全、免複雜工具、無玻璃碎片，輕鬆享受彩繪鑲嵌設計藝術",
+          "學會在玻璃、鏡片、壓克力等不同材質運用，以及減少氣泡與工具輔助技巧",
+          "課程作品共 3 件：復古時鐘、鏡子設計、壁燈"
+        ]
+      },
+      {
+        id: "korea-13",
+        category: "生活美學",
+        days: "1 日師資",
+        title: "KACC 花卉擴香師師資課程",
+        img: "images/korea-13.jpg",
+        price: "NT$ 13,800",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "完整教授專業鮮花乾燥方法與花藝配色美學",
+          "一共製作 4 樣作品：花鏡、高腳擴香玻璃杯、擴香玻璃盅、閃亮擴香瓶"
+        ]
+      },
+      {
+        id: "korea-14",
+        category: "生活美學",
+        days: "1 日師資",
+        title: "CCA 甜點飾品吊飾師資課程",
+        img: "images/korea-14.jpg",
+        price: "NT$ 8,900",
+        note: "銀角零卡 3・6 期 0 利率",
+        points: [
+          "完成三個可愛甜點吊飾（小熊餅乾、貓貓餅乾、夾心餅乾）",
+          "涵蓋模具使用與手捏技巧、餅乾與麵包烘焙質地上色",
+          "包含成品耐用防水技巧教學"
+        ]
+      }
+    ];
+
+    const selectedItems = new Map();
+    const certGrid = document.getElementById("certGrid");
+
+    function attachImageFallback(imgEl, filename) {
+      imgEl.addEventListener("error", () => {
+        const wrapper = imgEl.parentElement;
+        if (!wrapper) return;
+        wrapper.innerHTML = `<div class="img-fallback"><strong>Candle Castle</strong><span>請確認圖片路徑：${filename}</span></div>`;
+      }, { once: true });
+    }
+
+    function renderCertCourses(filter = "all") {
+      certGrid.innerHTML = "";
+      const list = filter === "all" ? certCourses : certCourses.filter((c) => c.category === filter);
+
+      list.forEach((course) => {
+        const isSelected = selectedItems.has(course.id);
+        const card = document.createElement("article");
+        card.className = "course-card";
+        card.innerHTML = `
+          <div class="course-thumb">
+            <img src="${course.img}" alt="${course.title}" loading="lazy" />
+            <span class="course-cat">${course.category}</span>
+            <span class="course-days">${course.days}</span>
+          </div>
+          <div class="course-body">
+            <h2 class="course-title">${course.title}</h2>
+            <ul class="cert-points">
+              ${course.points.map((p) => `<li>${p}</li>`).join("")}
+            </ul>
+            <div class="course-footer">
+              <div class="price-tag">${course.price}<span class="price-sub">${course.note}</span></div>
+              <button class="select-btn ${isSelected ? "selected" : ""}" data-id="${course.id}" data-title="${course.title}（${course.price}）" type="button">
+                ${isSelected ? "✓ 已加入清單" : "＋ 加入諮詢清單"}
+              </button>
+            </div>
+          </div>
+        `;
+        attachImageFallback(card.querySelector("img"), course.img);
+        certGrid.appendChild(card);
+      });
+    }
+
+    renderCertCourses();
+
+    document.getElementById("certFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      document.querySelectorAll("#certFilters .filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderCertCourses(btn.dataset.filter);
+    });
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".select-btn");
+      if (!btn) return;
+      const id = btn.dataset.id;
+      const title = btn.dataset.title;
+      if (selectedItems.has(id)) selectedItems.delete(id);
+      else selectedItems.set(id, title);
+      updateSelectButtons();
+      updateCartBar();
+    });
+
+    function updateSelectButtons() {
+      document.querySelectorAll(".select-btn").forEach((btn) => {
+        const active = selectedItems.has(btn.dataset.id);
+        btn.classList.toggle("selected", active);
+        btn.textContent = active ? "✓ 已加入清單" : "＋ 加入諮詢清單";
+      });
+    }
+
+    const cartBar = document.getElementById("cartBar");
+    const cartCount = document.getElementById("cartCount");
+    function updateCartBar() {
+      cartCount.textContent = selectedItems.size;
+      cartBar.classList.toggle("visible", selectedItems.size > 0);
+    }
+
+    document.getElementById("clearCartBtn").addEventListener("click", () => {
+      selectedItems.clear();
+      updateSelectButtons();
+      updateCartBar();
+    });
+
+    const inquiryModal = document.getElementById("inquiryModal");
+    const selectedChips = document.getElementById("selectedChips");
+    const msgPreview = document.getElementById("msgPreview");
+    const inqInputs = ["inqDate", "inqPeople", "inqGoal", "inqName"].map((id) => document.getElementById(id));
+
+    function renderInquiryModal() {
+      selectedChips.innerHTML = "";
+      selectedItems.forEach((title, id) => {
+        const chip = document.createElement("span");
+        chip.className = "chip";
+        chip.innerHTML = `${title} <button type="button" aria-label="移除">×</button>`;
+        chip.querySelector("button").addEventListener("click", () => {
+          selectedItems.delete(id);
+          updateSelectButtons();
+          updateCartBar();
+          if (selectedItems.size === 0) inquiryModal.classList.remove("open");
+          else renderInquiryModal();
+        });
+        selectedChips.appendChild(chip);
+      });
+      updateInquiryText();
+    }
+
+    function updateInquiryText() {
+      const itemsText = Array.from(selectedItems.values()).map((t, i) => `${i + 1}. ${t}`).join("\n");
+      const dateVal = document.getElementById("inqDate").value.trim() || "（待填寫）";
+      const peopleVal = document.getElementById("inqPeople").value.trim() || "（待填寫）";
+      const goalVal = document.getElementById("inqGoal").value.trim() || "（待填寫）";
+      const nameVal = document.getElementById("inqName").value.trim() || "（待填寫）";
+
+      msgPreview.value =
+`小雨老師您好！我想諮詢 Candle Castle 燭堡韓國師資證書課程：
+
+【感興趣的證書課程】
+${itemsText}
+
+【上課與聯絡資訊】
+・預計上課月份／時段：${dateVal}
+・上課人數：${peopleVal}
+・進修目標：${goalVal}
+・聯絡人稱呼：${nameVal}
+
+再麻煩老師協助提供排課檔期與細節，謝謝！`;
+    }
+
+    inqInputs.forEach((input) => input.addEventListener("input", updateInquiryText));
+    document.getElementById("openInquiryBtn").addEventListener("click", () => {
+      renderInquiryModal();
+      inquiryModal.classList.add("open");
+    });
+    document.getElementById("inquiryClose").addEventListener("click", () => inquiryModal.classList.remove("open"));
+    inquiryModal.addEventListener("click", (e) => { if (e.target === inquiryModal) inquiryModal.classList.remove("open"); });
+
+    const copyMsgBtn = document.getElementById("copyMsgBtn");
+    copyMsgBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(msgPreview.value);
+      } catch {
+        msgPreview.select();
+        document.execCommand("copy");
+      }
+      copyMsgBtn.textContent = "已複製！可貼至 LINE";
+      setTimeout(() => { copyMsgBtn.textContent = "一鍵複製訊息"; }, 2200);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") inquiryModal.classList.remove("open");
+    });
+  </script>
+</body>
+</html>
